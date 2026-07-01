@@ -1,0 +1,2 @@
+mkdir /mnt
+echo finished.
